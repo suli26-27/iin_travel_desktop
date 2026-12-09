@@ -1,11 +1,24 @@
+/*
+* File: TravelController.java
+* Author: Erős János
+* Copyright: 2026, Erős János
+* Group: Szoft II-N
+* Date: 2026-12-09
+* Github: https://github.com/erosjanos/
+* Licenc: MIT
+*/
+
 package com.example;
 
 import java.util.List;
 
+import javafx.application.Platform;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
+import javafx.scene.control.Alert;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
+import javafx.scene.control.Alert.AlertType;
 import javafx.scene.control.cell.PropertyValueFactory;
 
 public class TravelController {
@@ -49,12 +62,18 @@ public class TravelController {
 
     @FXML
     void onClickAboutButton(ActionEvent event) {
-
+        Alert alert = new Alert(AlertType.INFORMATION);
+        alert.setTitle("Névjegy");
+        alert.setHeaderText("Travel");
+        alert.setContentText("Travel\nVerzió: 1.0\nJavaFX\nSzerző: Erős István\n"+
+        "Licenc: MIT\nCsoport: II-N\n2026-12-09");
+        alert.initOwner(App.currentStage);
+        alert.show();
     }
 
     @FXML
     void onClickExitButton(ActionEvent event) {
-
+        Platform.exit();
     }
 
 }

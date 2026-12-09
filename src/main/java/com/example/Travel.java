@@ -1,3 +1,13 @@
+/*
+* File: Travel.java
+* Author: Erős János
+* Copyright: 2026, Erős János
+* Group: Szoft II-N
+* Date: 2026-12-09
+* Github: https://github.com/erosjanos/
+* Licenc: MIT
+*/
+
 package com.example;
 
 public class Travel {

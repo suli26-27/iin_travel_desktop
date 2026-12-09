@@ -37,8 +37,8 @@
    <right>
       <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="100.0" spacing="10.0" BorderPane.alignment="CENTER">
          <children>
-            <Button mnemonicParsing="false" onAction="#onClickAboutButton" text="Button" />
-            <Button mnemonicParsing="false" onAction="#onClickExitButton" text="Button" />
+            <Button mnemonicParsing="false" onAction="#onClickAboutButton" prefWidth="80.0" text="Névjegy" />
+            <Button mnemonicParsing="false" onAction="#onClickExitButton" prefWidth="80.0" text="Kilépés" />
          </children>
          <BorderPane.margin>
             <Insets top="10.0" />
